@@ -94,10 +94,6 @@ Recommended order:
 5. `04_modeling_no_season.ipynb`
 6. `05_interpretability.ipynb`
 
-Raw and processed data are included, so collection and preprocessing can be skipped when reproducing modeling results. The collection notebook additionally requires `requests`.
-
-Run the with-season modeling notebook before the without-season notebook because the latter reads its CV results. The interpretability notebook uses the saved SVR pipeline.
-
 ## Limitations
 
 The project uses historical reanalysis data and a limited set of weather variables. The model can miss abrupt temperature changes, and its practical value depends on the application’s accuracy requirements.
