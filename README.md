@@ -94,11 +94,12 @@ Recommended order:
 5. `04_modeling_no_season.ipynb`
 6. `05_interpretability.ipynb`
 
-## Limitations
+## Limitations and Future Work
 
-The project uses historical reanalysis data and a limited set of weather variables. The model can miss abrupt temperature changes, and its practical value depends on the application’s accuracy requirements.
-
-Future work could incorporate humidity and pressure, evaluate RMSE to emphasize large errors, and assess performance using real-time weather data.
+- **Data limitations:** We rely on ERA5 reanalysis data and a limited set of weather variables.
+- **Extreme temperature changes:** The model has difficulty predicting abrupt temperature changes.
+- **Additional evaluation metrics:** Include RMSE to better assess large prediction errors.
+- **Future improvements:** Incorporate humidity, pressure, and real-time weather data for more practical forecasting.
 
 ## License
 
