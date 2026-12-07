@@ -80,6 +80,12 @@ We used grouped permutation importance and SHAP to interpret the selected model.
 
 Full results are available in `results/`, figures in `figures/`, and source notebooks in `src/`.
 
+## Model Interpretability
+
+We used grouped permutation importance and seasonal mean absolute SHAP to explain how the selected SVR predicts Boston’s next-day mean temperature. We treated each weather variable’s seven daily lags as one group. Both methods ranked temperature history first and wind second. Shuffling temperature histories across all test dates increased mean absolute error by 6.71°C, while shuffling within seasons increased it by 2.74°C.
+
+Local SHAP plots show how each weather variable shifted the forecast from its seasonal baseline on the days with the largest summer rise and winter drop. The model anticipated the direction of both changes but underestimated their magnitude. For example, on December 24, 2022, it predicted 4.3°C of cooling, while the observed daily mean fell by 17.1°C.
+
 ## Environment and Setup
 
 We use the **same environment setup as the DATA 1030 course**. The environment and packages were copied from the course setup. See [`environment.yml`](environment.yml) for the specific **Python and package versions**.
