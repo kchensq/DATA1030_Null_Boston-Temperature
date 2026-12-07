@@ -84,6 +84,16 @@ Full results are available in `results/`, figures in `figures/`, and source note
 
 We use the **same environment setup as the DATA 1030 course**. The environment and packages were copied from the course setup. See [`environment.yml`](environment.yml) for the specific **Python and package versions**.
 
+Key versions:
+- Python 3.14.6
+- NumPy 2.4.6
+- pandas 3.0.3
+- Matplotlib 3.11.0
+- seaborn 0.13.2
+- scikit-learn 1.9.0
+- XGBoost 3.2.0
+- SHAP 0.52.0
+
 Run notebooks from the `src/` directory using the specified environment.
 
 Recommended order:
